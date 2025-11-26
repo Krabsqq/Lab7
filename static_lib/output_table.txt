@@ -1,0 +1,19 @@
+MATHEMATICAL FUNCTION RESULTS
+Function: f(x) = 0.4*(x-100)^3 + 0.3*x^2 - 0.2*x + 200
+Start: 10.00, End: 50.00, Points: 10, Step: 5.00
+Group: PI-p51, Student: Pankratov Ivan
+
+Table of values:
+Point No. |     x     |   f(x)   
+----------|-----------|----------
+        1 |     10.00 | -291372.00
+        2 |     15.00 | -245385.50
+        3 |     20.00 | -204484.00
+        4 |     25.00 | -168367.50
+        5 |     30.00 | -136736.00
+        6 |     35.00 | -109289.50
+        7 |     40.00 | -85728.00
+        8 |     45.00 | -65751.50
+        9 |     50.00 | -49060.00
+
+Total points calculated: 9
